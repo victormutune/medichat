@@ -1,0 +1,26 @@
+{
+  "name": "MediMind",
+  "short_name": "MediMind",
+  "description": "Self-Evolving Medical Intelligence",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a5bd3",
+  "theme_color": "#0a5bd3",
+  "icons": [
+    {
+      "src": "/static/image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/image.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+
+
